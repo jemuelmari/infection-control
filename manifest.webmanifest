@@ -1,0 +1,16 @@
+{
+  "name": "NCM 103 Infection Control",
+  "short_name": "Infection control",
+  "description": "Lessons, quizzes and evaluation exam for the NCM 103 infection control skills laboratory.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e9f1ef",
+  "theme_color": "#0f2f3a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
